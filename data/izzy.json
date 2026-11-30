@@ -7,8 +7,305 @@
   "icon": "https://apt.izzysoft.de/fdroid/repo/org.wisso.newpipematerial/en-US/icon.png",
   "stars": 0,
   "homepage": "https://github.com/wizdom13/WizeStream",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.wisso.newpipematerial_1050000.apk",
-  "version": "1.50.0"
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.wisso.newpipematerial_1055000.apk",
+  "version": "1.55.0"
+ },
+ {
+  "id": "izzy:org.privacyguides.verifiedapps",
+  "source": "izzy",
+  "name": "Privacy Guides Verified Apps",
+  "summary": "An app signing certificate hash verifier based on a crowdsourced dataset.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/org.privacyguides.verifiedapps/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/privacyguides/verified-apps-android",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.privacyguides.verifiedapps_26110002.apk",
+  "version": "26.11.2"
+ },
+ {
+  "id": "izzy:org.listenbrainz.android",
+  "source": "izzy",
+  "name": "ListenBrainz",
+  "summary": "The Official ListenBrainz App",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/org.listenbrainz.android/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/metabrainz/listenbrainz-android",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.listenbrainz.android_21610.apk",
+  "version": "2.16.1.0"
+ },
+ {
+  "id": "izzy:org.courville.nova",
+  "source": "izzy",
+  "name": "Nova Video Player",
+  "summary": "Video player for local/network content with subtitle/metadata download support",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/org.courville.nova/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://www.reddit.com/r/NovaVideoPlayer",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.courville.nova_2676502.apk",
+  "version": "6.6.7-20261129.1913"
+ },
+ {
+  "id": "izzy:org.application.shikiapp",
+  "source": "izzy",
+  "name": "ShikiApp",
+  "summary": "Unofficial Shikimori mobile app",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/org.application.shikiapp/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/pewaru-333/ShikiApp",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.application.shikiapp_64.apk",
+  "version": "alpha-0.8.7"
+ },
+ {
+  "id": "izzy:one.jwr.interstellar",
+  "source": "izzy",
+  "name": "Interstellar",
+  "summary": "An open source Mbin & Lemmy client, connecting you to the fediverse.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/one.jwr.interstellar/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://interstellar.jwr.one/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/one.jwr.interstellar_2027.apk",
+  "version": "0.12.0"
+ },
+ {
+  "id": "izzy:devs.org.calculator",
+  "source": "izzy",
+  "name": "Calculator - Hide Files",
+  "summary": "Encrypted file vault with calculator interface",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/devs.org.calculator/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/Binondi/Calculator-Hide-Files",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/devs.org.calculator_19.apk",
+  "version": "2.1.4"
+ },
+ {
+  "id": "izzy:dev.pgaxis.musicaxs",
+  "source": "izzy",
+  "name": "Music.axs",
+  "summary": "Free and open-source music player",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.pgaxis.musicaxs/cs-CZ/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/PGAxis/MusicPlayer",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.pgaxis.musicaxs_39.apk",
+  "version": "1.15.0"
+ },
+ {
+  "id": "izzy:dev.jdtech.jellyfin",
+  "source": "izzy",
+  "name": "Findroid",
+  "summary": "Third-party native Jellyfin app",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.jdtech.jellyfin/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/jarnedemeulemeester/findroid",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.jdtech.jellyfin_35.apk",
+  "version": "1.2.1"
+ },
+ {
+  "id": "izzy:de.eric_scheibler.tactileclock",
+  "source": "izzy",
+  "name": "Tactile Clock",
+  "summary": "Double-click the power button of your device to vibrate the current time",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/de.eric_scheibler.tactileclock/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://www.eric-scheibler.de/de/blog/2016/05/android-app-tactileclock-vibriert-die-aktuelle-uhrzeit/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.eric_scheibler.tactileclock_18.apk",
+  "version": "2.6.3"
+ },
+ {
+  "id": "izzy:com.vlad805.fmradio",
+  "source": "izzy",
+  "name": "RFM Radio",
+  "summary": "Real FM radio for rooted Qualcomm Android devices",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.vlad805.fmradio/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://rfm.velu.ga/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.vlad805.fmradio_1000.apk",
+  "version": "0.10.0"
+ },
+ {
+  "id": "izzy:com.snooptiger9.bkey",
+  "source": "izzy",
+  "name": "bkey",
+  "summary": "A keyboard built on BlackBerry Keyboard - Classic's swipe gestures",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.snooptiger9.bkey/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/snooptiger9/bkey-keyboard",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.snooptiger9.bkey_320.apk",
+  "version": "320.0"
+ },
+ {
+  "id": "izzy:com.sidhant.path",
+  "source": "izzy",
+  "name": "Path : Step Counter",
+  "summary": "Lightweight, privacy-first step tracker. No tracking, no ads, 100% open source.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.sidhant.path/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/sidhant947/Path",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.sidhant.path_3022.apk",
+  "version": "2.0.10"
+ },
+ {
+  "id": "izzy:com.shub39.grit",
+  "source": "izzy",
+  "name": "Grit: Habit Tracker, ToDo List",
+  "summary": "Simple to-do list & habit tracker with streaks, analytics and widgets",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.shub39.grit/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/shub39/Grit",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.shub39.grit_6520.apk",
+  "version": "6.5.2"
+ },
+ {
+  "id": "izzy:com.razeeman.util.simpletimetracker",
+  "source": "izzy",
+  "name": "Simple Time Tracker",
+  "summary": "Time tracker for work, study, and building better daily habits.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.razeeman.util.simpletimetracker/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/Razeeman/Android-SimpleTimeTracker",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.razeeman.util.simpletimetracker_157.apk",
+  "version": "1.62"
+ },
+ {
+  "id": "izzy:com.kelani.sbdtracker",
+  "source": "izzy",
+  "name": "Kelani SBD Tracker",
+  "summary": "Offline-first powerlifting tracker for Squat, Bench and Deadlift.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.kelani.sbdtracker/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/mburgosfr-star/kelani-sbd-tracker",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.kelani.sbdtracker_187.apk",
+  "version": "2.0.87"
+ },
+ {
+  "id": "izzy:com.gitlab.mudlej.MjPdfReader",
+  "source": "izzy",
+  "name": "MJ PDF",
+  "summary": "A simple PDF viewer",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.gitlab.mudlej.MjPdfReader/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://gitlab.com/mudlej_android/mj_pdf_reader",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.gitlab.mudlej.MjPdfReader_2059.apk",
+  "version": "3.2.0"
+ },
+ {
+  "id": "izzy:com.eblan.launcher",
+  "source": "izzy",
+  "name": "Yagni Launcher",
+  "summary": "Stock Android Launcher From Scratch",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.eblan.launcher/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/T31n/YagniLauncher",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.eblan.launcher_118.apk",
+  "version": "1.1.8-alpha"
+ },
+ {
+  "id": "izzy:com.deliacheminot.mona",
+  "source": "izzy",
+  "name": "Mona - HRT journal",
+  "summary": "Your trans health companion",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.deliacheminot.mona/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/mona-hrt/mona",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.deliacheminot.mona_2037.apk",
+  "version": "1.26.0"
+ },
+ {
+  "id": "izzy:com.best.deskclock",
+  "source": "izzy",
+  "name": "Clock",
+  "summary": "Alarm, clock, timer and stopwatch mode",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.best.deskclock/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/BlackyHawky/Clock",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.best.deskclock_2040.apk",
+  "version": "2.40"
+ },
+ {
+  "id": "izzy:app.pwhs.universalinstaller",
+  "source": "izzy",
+  "name": "Universal Installer",
+  "summary": "APK/XAPK installer with silent installs via Shizuku, Root or Dhizuku.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/app.pwhs.universalinstaller/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://universal-installer.pwhs.app/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/app.pwhs.universalinstaller_51.apk",
+  "version": "2.1.0"
+ },
+ {
+  "id": "izzy:app.pwhs.blockads",
+  "source": "izzy",
+  "name": "BlockAds: Clean Internet",
+  "summary": "Block ads & trackers system-wide. Firewall, SafeSearch, profiles",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/app.pwhs.blockads/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/pass-with-high-score/blockads-android",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/app.pwhs.blockads_71.apk",
+  "version": "7.2.2"
+ },
+ {
+  "id": "izzy:app.pachli",
+  "source": "izzy",
+  "name": "Pachli for Mastodon",
+  "summary": "A full-featured Android client for Mastodon and similar servers.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/app.pachli/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://pachli.app/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/app.pachli_58.apk",
+  "version": "3.11.0"
+ },
+ {
+  "id": "izzy:com.je.dejpeg",
+  "source": "izzy",
+  "name": "DeJPEG",
+  "summary": "An offline image compression and noise remover",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.je.dejpeg/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://codeberg.org/dryerlint/dejpeg",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.je.dejpeg_501.apk",
+  "version": "5.0.1"
+ },
+ {
+  "id": "izzy:com.fazilvk.fluxtube",
+  "source": "izzy",
+  "name": "FluxTube",
+  "summary": "Ad-free YouTube client with downloads, background play, PiP & multiple backends",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.fazilvk.fluxtube/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/mu-fazil-vk/FluxTube",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.fazilvk.fluxtube_2016.apk",
+  "version": "0.10.1"
+ },
+ {
+  "id": "izzy:pan.alexander.tordnscrypt",
+  "source": "izzy",
+  "name": "InviZible Pro **BETA**",
+  "summary": "Combine the strengths of Tor, DNSCrypt and I2P for security and anonymity",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/pan.alexander.tordnscrypt/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/Gedsh/InviZible",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/pan.alexander.tordnscrypt_2278.apk",
+  "version": "2.7.8"
+ },
+ {
+  "id": "izzy:org.elnix.dragonlauncher",
+  "source": "izzy",
+  "name": "Dragon Launcher",
+  "summary": "Launch your apps via gesture",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/org.elnix.dragonlauncher/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/Elnix90/Dragon-Launcher",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.elnix.dragonlauncher_79.apk",
+  "version": "4.7.1 (Têtard)"
+ },
+ {
+  "id": "izzy:moe.sable.client",
+  "source": "izzy",
+  "name": "Sable",
+  "summary": "Customisable encrypted Matrix chat with personas, themes, forums, calls and GIFs",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/moe.sable.client/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://app.sable.moe/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/moe.sable.client_260110052.apk",
+  "version": "26.11.5"
  },
  {
   "id": "izzy:me.rosuh.easywatermark",
@@ -18,8 +315,8 @@
   "icon": "https://apt.izzysoft.de/fdroid/repo/me.rosuh.easywatermark/en-US/icon.png",
   "stars": 0,
   "homepage": "https://github.com/rosuH/EasyWatermark",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/me.rosuh.easywatermark_30007.apk",
-  "version": "3.0.7"
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/me.rosuh.easywatermark_30100.apk",
+  "version": "3.1.0"
  },
  {
   "id": "izzy:it.fast4x.riplay",
@@ -29,8 +326,954 @@
   "icon": "https://apt.izzysoft.de/fdroid/repo/it.fast4x.riplay/en-US/icon.png",
   "stars": 0,
   "homepage": "https://github.com/fast4x/RiPlay",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/it.fast4x.riplay_113.apk",
-  "version": "0.8.7"
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/it.fast4x.riplay_117.apk",
+  "version": "0.8.8"
+ },
+ {
+  "id": "izzy:io.github.wiiznokes.gitnote",
+  "source": "izzy",
+  "name": "GitNote",
+  "summary": "Take note, using a git backend",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/io.github.wiiznokes.gitnote/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/wiiznokes/gitnote",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.wiiznokes.gitnote_24.apk",
+  "version": "26.11"
+ },
+ {
+  "id": "izzy:in.sunilpaulmathew.batteryplus",
+  "source": "izzy",
+  "name": "Battery Plus",
+  "summary": "A clean, zero-overhead utility for real-time battery hardware metrics",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/in.sunilpaulmathew.batteryplus/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/sunilpaulmathew/BatteryPlus",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/in.sunilpaulmathew.batteryplus_7.apk",
+  "version": "v0.7"
+ },
+ {
+  "id": "izzy:eu.darken.bluemusic",
+  "source": "izzy",
+  "name": "Bluetooth Volume Manager",
+  "summary": "Individual voice & music volume configuration for Bluetooth devices.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/eu.darken.bluemusic/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/d4rken-org/bluemusic",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/eu.darken.bluemusic_30603000.apk",
+  "version": "3.6.3-rc0"
+ },
+ {
+  "id": "izzy:eu.darken.apl",
+  "source": "izzy",
+  "name": "airplanes.live Flight Tracker",
+  "summary": "Live flights from the airplanes.live community: map, airports, alerts, AR",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/eu.darken.apl/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/d4rken-org/airplanes-live-app",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/eu.darken.apl_10101000.apk",
+  "version": "1.1.1-rc0"
+ },
+ {
+  "id": "izzy:dev.msfjarvis.claw.android",
+  "source": "izzy",
+  "name": "Claw",
+  "summary": "unofficial client for lobste.rs",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.msfjarvis.claw.android/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/msfjarvis/compose-lobsters",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.msfjarvis.claw.android_17700.apk",
+  "version": "1.77.0"
+ },
+ {
+  "id": "izzy:dev.bg.jetbird",
+  "source": "izzy",
+  "name": "JetBird",
+  "summary": "An unofficial, FLOSS, native Android NetBird client built with privacy in mind",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.bg.jetbird/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://codeberg.org/bg443/JetBird",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.bg.jetbird_621.apk",
+  "version": "1.9.2"
+ },
+ {
+  "id": "izzy:deckers.thibault.aves",
+  "source": "izzy",
+  "name": "Aves",
+  "summary": "Gallery and metadata explorer",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/deckers.thibault.aves/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/deckerst/aves",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/deckers.thibault.aves_18702.apk",
+  "version": "1.15.13"
+ },
+ {
+  "id": "izzy:de.storchp.opentracks.osmplugin",
+  "source": "izzy",
+  "name": "OSM Dashboard for OpenTracks",
+  "summary": "OpenStreetMap dashboard for OpenTracks",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://opentracksapp.com/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin_72.apk",
+  "version": "6.11.0"
+ },
+ {
+  "id": "izzy:de.storchp.opentracks.osmplugin.offline",
+  "source": "izzy",
+  "name": "OSM Dashboard Offline for OpenTracks",
+  "summary": "OpenStreetMap dashboard for OpenTracks without internet permission",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin.offline/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://opentracksapp.com/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin.offline_72.apk",
+  "version": "6.11.0"
+ },
+ {
+  "id": "izzy:com.watea.radio_upnp",
+  "source": "izzy",
+  "name": "RadioUpnp",
+  "summary": "Minimalist internet radio with UPnP/DLNA & Google Cast support",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.watea.radio_upnp/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/watea/RadioUpnp",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.watea.radio_upnp_302037.apk",
+  "version": "3.02.037"
+ },
+ {
+  "id": "izzy:com.tymwitko.recents",
+  "source": "izzy",
+  "name": "Recents",
+  "summary": "Launcher-agnostic \"Recents\" menu for Android.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.tymwitko.recents/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/tymwitko/Recents",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.tymwitko.recents_37.apk",
+  "version": "1.8.2"
+ },
+ {
+  "id": "izzy:com.sidhant.wallet",
+  "source": "izzy",
+  "name": "Wallet: Offline Card Manager",
+  "summary": "Offline card vault for credit, debit, passes, and identity cards",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.sidhant.wallet/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/sidhant947/Wallet",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.sidhant.wallet_4602.apk",
+  "version": "2.0.0"
+ },
+ {
+  "id": "izzy:com.roundsalmon4.appverifier",
+  "source": "izzy",
+  "name": "AppVerifier BG",
+  "summary": "Verify installed apps against shared signature hashes and databases.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.roundsalmon4.appverifier/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/RoundSalmon4/AppVerifierBG",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.roundsalmon4.appverifier_31.apk",
+  "version": "0.8.0"
+ },
+ {
+  "id": "izzy:com.oksigenia.oksigenia_sos",
+  "source": "izzy",
+  "name": "Oksigenia SOS",
+  "summary": "Smart safety and distress alerts with fall and inactivity detection.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.oksigenia.oksigenia_sos/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/OksigeniaSL/oksigenia-sos",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.oksigenia.oksigenia_sos_434002.apk",
+  "version": "4.3.4"
+ },
+ {
+  "id": "izzy:com.leanbitlab.ltvL",
+  "source": "izzy",
+  "name": "LTvLauncher",
+  "summary": "An open-source, Flutter-based alternative launcher for Android TV.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.leanbitlab.ltvL/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/leanbitlab-org/LtvLauncher",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.leanbitlab.ltvL_8118.apk",
+  "version": "2026.11.28"
+ },
+ {
+  "id": "izzy:com.jksalcedo.passvault",
+  "source": "izzy",
+  "name": "PassVault",
+  "summary": "A secure, lightweight, and 100% offline password manager.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.jksalcedo.passvault/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/jksalcedo/PassVault",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.jksalcedo.passvault_46.apk",
+  "version": "2.2.4"
+ },
+ {
+  "id": "izzy:com.github.stsaz.phiola",
+  "source": "izzy",
+  "name": "phiola",
+  "summary": "Fast audio player, recorder, converter",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.github.stsaz.phiola/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/stsaz/phiola",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.github.stsaz.phiola_21600.apk",
+  "version": "2.16"
+ },
+ {
+  "id": "izzy:com.fibelatti.pinboard",
+  "source": "izzy",
+  "name": "Pinkt for Bookmarking",
+  "summary": "Pinkt is an unofficial bookmarking client for Pinboard and Linkding",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.fibelatti.pinboard/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/fibelatti/pinboard-kotlin",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.fibelatti.pinboard_3210000.apk",
+  "version": "3.21"
+ },
+ {
+  "id": "izzy:com.demizo.daily_you",
+  "source": "izzy",
+  "name": "Daily You",
+  "summary": "Every day is worth remembering…",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.demizo.daily_you/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/Demizo/Daily_You",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.demizo.daily_you_30110012.apk",
+  "version": "3.11.1"
+ },
+ {
+  "id": "izzy:com.darkrockstudios.apps.hammer.android",
+  "source": "izzy",
+  "name": "Hammer",
+  "summary": "A simple tool for building stories.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.darkrockstudios.apps.hammer.android/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/Darkrock-Studios/hammer-editor",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.darkrockstudios.apps.hammer.android_312030000.apk",
+  "version": "3.12.3"
+ },
+ {
+  "id": "izzy:com.aurora.store",
+  "source": "izzy",
+  "name": "Aurora Store",
+  "summary": "An unofficial FOSS client to Google Play with an elegant design and privacy",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.aurora.store/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://auroraoss.com",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.aurora.store_77.apk",
+  "version": "4.8.5"
+ },
+ {
+  "id": "izzy:com.wreckingbang.selftube",
+  "source": "izzy",
+  "name": "Self.Tube",
+  "summary": "A modern, feature-rich TubeArchivist companion app",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.wreckingbang.selftube/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://codeberg.org/WreckingBANG/Self.Tube",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.wreckingbang.selftube_2010.apk",
+  "version": "0.2.3"
+ },
+ {
+  "id": "izzy:uk.nktnet.webviewkiosk",
+  "source": "izzy",
+  "name": "Webview Kiosk",
+  "summary": "Turn your Android device into a locked-down web page in fullscreen mode.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/uk.nktnet.webviewkiosk/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://webviewkiosk.nktnet.uk/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/uk.nktnet.webviewkiosk_144.apk",
+  "version": "0.26.29"
+ },
+ {
+  "id": "izzy:page.ooooo.geoshare",
+  "source": "izzy",
+  "name": "GeoShare: Jump Between Maps",
+  "summary": "Open map links in other map apps and copy coordinates",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/page.ooooo.geoshare/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/jakubvalenta/geoshare",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/page.ooooo.geoshare_56.apk",
+  "version": "6.13.0"
+ },
+ {
+  "id": "izzy:dev.brgr.outspoke",
+  "source": "izzy",
+  "name": "Outspoke",
+  "summary": "On-device speech-to-text keyboard powered by Parakeet - no cloud, no tracking.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.brgr.outspoke/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/minburg/outspoke",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.brgr.outspoke_132.apk",
+  "version": "0.4.1"
+ },
+ {
+  "id": "izzy:dev.bg.skylib",
+  "source": "izzy",
+  "name": "Skylib",
+  "summary": "An alternative Bluesky frontend",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.bg.skylib/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://codeberg.org/bg443/Skylib",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.bg.skylib_15.apk",
+  "version": "1.3.3"
+ },
+ {
+  "id": "izzy:com.w2sv.wifiwidget",
+  "source": "izzy",
+  "name": "WiFi Widget",
+  "summary": "Configurable widget for the monitoring of your WiFi connection details",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.w2sv.wifiwidget/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/w2sv/WiFi-Widget",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.w2sv.wifiwidget_77.apk",
+  "version": "1.9.0"
+ },
+ {
+  "id": "izzy:com.shub39.rush",
+  "source": "izzy",
+  "name": "Rush: Lyrics, Karaoke & Cards",
+  "summary": "Synced lyrics, romanization & beautiful share cards for your songs",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.shub39.rush/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/shub39/Rush",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.shub39.rush_7530.apk",
+  "version": "7.5.3"
+ },
+ {
+  "id": "izzy:com.rosan.dhizuku",
+  "source": "izzy",
+  "name": "Dhizuku",
+  "summary": "A tool that can share Device Owner permissions to other applications.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.rosan.dhizuku/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/iamr0s/Dhizuku",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.rosan.dhizuku_21.apk",
+  "version": "2.13.1"
+ },
+ {
+  "id": "izzy:com.maxrave.simpmusic",
+  "source": "izzy",
+  "name": "SimpMusic",
+  "summary": "A simple music app using YouTube Music for backend",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/maxrave-dev/SimpMusic",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic_64.apk",
+  "version": "2.7.0"
+ },
+ {
+  "id": "izzy:com.machiav3lli.backup",
+  "source": "izzy",
+  "name": "Neo Backup",
+  "summary": "The open-source tool to backup your apps and data",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.machiav3lli.backup/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/NeoApplications/Neo-Backup",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.machiav3lli.backup_8401.apk",
+  "version": "8.4.0-1"
+ },
+ {
+  "id": "izzy:com.likhithpraveenk.storii",
+  "source": "izzy",
+  "name": "Storii - audiobookshelf client",
+  "summary": "Audiobookshelf client with downloads, accurate playback sync, and Android Auto",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.likhithpraveenk.storii/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/likhithpraveenk/storii",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.likhithpraveenk.storii_5332.apk",
+  "version": "0.14.0"
+ },
+ {
+  "id": "izzy:com.jvdegithub.aiscatcher",
+  "source": "izzy",
+  "name": "AIS-catcher",
+  "summary": "Turns your android phone with a cheap DVB-T dongle into a portable AIS receiver.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.jvdegithub.aiscatcher/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/jvde-github/AIS-catcher-for-Android",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.jvdegithub.aiscatcher_127.apk",
+  "version": "1.27"
+ },
+ {
+  "id": "izzy:com.hardbacknutter.nevertoomanybooks",
+  "source": "izzy",
+  "name": "NeverTooManyBooks",
+  "summary": "keep track of your books and comics",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.hardbacknutter.nevertoomanybooks/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/tfonteyn/NeverTooManyBooks",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.hardbacknutter.nevertoomanybooks_137.apk",
+  "version": "8.2.1"
+ },
+ {
+  "id": "izzy:com.gokadzev.musify",
+  "source": "izzy",
+  "name": "Musify",
+  "summary": "Unlock the full potential of music: Stream effortlessly with one app!",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.gokadzev.musify/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://gokadzev.github.io/Musify",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.gokadzev.musify_2189.apk",
+  "version": "10.7.2"
+ },
+ {
+  "id": "izzy:com.geeksville.mesh",
+  "source": "izzy",
+  "name": "Meshtastic",
+  "summary": "The official app for Meshtastic, an open-source, off-grid, mesh radio.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.geeksville.mesh/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://meshtastic.org/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.geeksville.mesh_29323272.apk",
+  "version": "2.8.5 (29323272) fdroid"
+ },
+ {
+  "id": "izzy:app.simple.peri",
+  "source": "izzy",
+  "name": "Peristyle",
+  "summary": "Simple wallpaper manager app with Auto Wallpaper and Multi Folder support.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/app.simple.peri/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/Hamza417/Peristyle",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/app.simple.peri_987.apk",
+  "version": "v9.8.7"
+ },
+ {
+  "id": "izzy:ac.mdiq.Podcini.A",
+  "source": "izzy",
+  "name": "Podcini.A - Extensible media instrument",
+  "summary": "Your premier podcast/media instrument, now extensible, capable of YouTubing",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/ac.mdiq.Podcini.A/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/XilinJia/Podcini.A",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/ac.mdiq.Podcini.A_161.apk",
+  "version": "12.23.1"
+ },
+ {
+  "id": "izzy:us.materialio.app",
+  "source": "izzy",
+  "name": "Materialious",
+  "summary": "Modern material design for YouTube and Invidious.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/us.materialio.app/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://materialio.us/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/us.materialio.app_304.apk",
+  "version": "1.18.37"
+ },
+ {
+  "id": "izzy:org.owntracks.android",
+  "source": "izzy",
+  "name": "OwnTracks",
+  "summary": "Your location companion",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/org.owntracks.android/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://owntracks.org/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.owntracks.android_420600069.apk",
+  "version": "2.6.0"
+ },
+ {
+  "id": "izzy:eu.faircode.email",
+  "source": "izzy",
+  "name": "FairEmail",
+  "summary": "FairEmail - Fully featured, open source, privacy oriented email app for Android",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/eu.faircode.email/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://email.faircode.eu/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/eu.faircode.email_2342.apk",
+  "version": "1.2342"
+ },
+ {
+  "id": "izzy:de.hbch.traewelling",
+  "source": "izzy",
+  "name": "Träwelldroid",
+  "summary": "Free check-in service for recording journeys in public transport",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/de.hbch.traewelling/de/icon.png",
+  "stars": 0,
+  "homepage": "https://traewelldroid.de/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.hbch.traewelling_2332.apk",
+  "version": "2.28.0"
+ },
+ {
+  "id": "izzy:com.vpnhood.client.android.web",
+  "source": "izzy",
+  "name": "VpnHood! CLIENT: Self-host VPN",
+  "summary": "Self-hosted, secure, and open-source VPN client (require server key)",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.vpnhood.client.android.web/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/vpnhood/VpnHood/wiki",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.vpnhood.client.android.web_879.apk",
+  "version": "9.1.879"
+ },
+ {
+  "id": "izzy:com.openappslabs.jotter",
+  "source": "izzy",
+  "name": "Jotter",
+  "summary": "Not Just Another Notes App",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.openappslabs.jotter/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/OpenAppsLabs/Jotter",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.openappslabs.jotter_14.apk",
+  "version": "2.5.1"
+ },
+ {
+  "id": "izzy:com.monuk7735.nope.remote",
+  "source": "izzy",
+  "name": "Nope Remote",
+  "summary": "Universal IR & Android TV remote control with custom remotes, buttons & macros.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.monuk7735.nope.remote/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/monuk7735/nope-remote",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.monuk7735.nope.remote_27.apk",
+  "version": "2.7"
+ },
+ {
+  "id": "izzy:com.googol.android.apps.oneplayer",
+  "source": "izzy",
+  "name": "One Player",
+  "summary": "One Player is an offline all-in-one android native music & video Media Player",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.googol.android.apps.oneplayer/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/googol-apps/OnePlayer",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.googol.android.apps.oneplayer_50.apk",
+  "version": "1.8.0-foss"
+ },
+ {
+  "id": "izzy:com.eddyizm.degoogled.tempus",
+  "source": "izzy",
+  "name": "Tempus",
+  "summary": "An open-source and privacy focused music client for Subsonic",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.eddyizm.degoogled.tempus/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://eddyizm.github.io/tempus/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.eddyizm.degoogled.tempus_54.apk",
+  "version": "4.33.0"
+ },
+ {
+  "id": "izzy:com.craxiom.networksurvey",
+  "source": "izzy",
+  "name": "Network Survey",
+  "summary": "Survey cellular, Wi-Fi, Bluetooth and GNSS, then log, stream or upload the data",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.craxiom.networksurvey/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/christianrowlands/android-network-survey",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.craxiom.networksurvey_121002.apk",
+  "version": "2.1"
+ },
+ {
+  "id": "izzy:com.amrdeveloper.linkhub",
+  "source": "izzy",
+  "name": "LinkHub",
+  "summary": "Simple and effective link management app that can help you to mange links easily",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.amrdeveloper.linkhub/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/AmrDeveloper/LinkHub",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.amrdeveloper.linkhub_49.apk",
+  "version": "2.2.2"
+ },
+ {
+  "id": "izzy:me.hackerchick.catima",
+  "source": "izzy",
+  "name": "Catima — Loyalty Card Wallet",
+  "summary": "For your barcodes, memberships, loyalty programs, coupons and tickets.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/me.hackerchick.catima/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/CatimaLoyalty/Android",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/me.hackerchick.catima_1010.apk",
+  "version": "2.46.1"
+ },
+ {
+  "id": "izzy:tk.zwander.lockscreenwidgets",
+  "source": "izzy",
+  "name": "Widgets Anywhere",
+  "summary": "Use your widgets on the lock screen again!",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/tk.zwander.lockscreenwidgets/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/zacharee/LockscreenWidgets",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/tk.zwander.lockscreenwidgets_222.apk",
+  "version": "4.7.5"
+ },
+ {
+  "id": "izzy:s1m.hwfido2provider",
+  "source": "izzy",
+  "name": "Passchain",
+  "summary": "Use security key with Bluetooth, NFC, USB or your phone secure element",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/s1m.hwfido2provider/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://codeberg.org/s1m/hw-fido2-provider",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/s1m.hwfido2provider_17.apk",
+  "version": "1.1.2"
+ },
+ {
+  "id": "izzy:io.github.friesi23.mhabit",
+  "source": "izzy",
+  "name": "Table Habit",
+  "summary": "Boost your own habit growth with charts.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/io.github.friesi23.mhabit/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/FriesI23/mhabit",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.friesi23.mhabit_2214.apk",
+  "version": "1.27.25"
+ },
+ {
+  "id": "izzy:com.nvllz.stepsy",
+  "source": "izzy",
+  "name": "Stepsy: Step Counter",
+  "summary": "Lightweight step counting app",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.nvllz.stepsy/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/nvllz/stepsy",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.nvllz.stepsy_21.apk",
+  "version": "2.0.0"
+ },
+ {
+  "id": "izzy:com.akylas.documentscanner",
+  "source": "izzy",
+  "name": "OSS Document Scanner",
+  "summary": "Scan all your documents",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.akylas.documentscanner/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.akylas.documentscanner_167.apk",
+  "version": "2.00.1.167"
+ },
+ {
+  "id": "izzy:com.akylas.cardwallet",
+  "source": "izzy",
+  "name": "OSS Card Wallet",
+  "summary": "All your cards secured and without ad!",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.akylas.cardwallet/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.akylas.cardwallet_90.apk",
+  "version": "2.00.1.90"
+ },
+ {
+  "id": "izzy:org.exbin.bined.editor.android",
+  "source": "izzy",
+  "name": "BinEd - Hex Editor",
+  "summary": "Editor for binary data (hex viewer/editor)",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/org.exbin.bined.editor.android/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/exbin/bined-android",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.exbin.bined.editor.android_21.apk",
+  "version": "0.2.12"
+ },
+ {
+  "id": "izzy:ls.bloomee.musicplayer",
+  "source": "izzy",
+  "name": "Bloomee",
+  "summary": "Experience music without limits.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/ls.bloomee.musicplayer/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://tunes.bloomeex.org/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/ls.bloomee.musicplayer_2208.apk",
+  "version": "3.1.2"
+ },
+ {
+  "id": "izzy:io.github.alessioc42.sph",
+  "source": "izzy",
+  "name": "Lanis",
+  "summary": "App for the Hesse school portal.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/io.github.alessioc42.sph/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/lanis-mobile/lanis",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.alessioc42.sph_2098.apk",
+  "version": "4.4.0"
+ },
+ {
+  "id": "izzy:dev.imranr.obtainium",
+  "source": "izzy",
+  "name": "Obtainium",
+  "summary": "Get Android app updates directly from the source",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.imranr.obtainium/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/ImranR98/Obtainium/wiki",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.imranr.obtainium_33633.apk",
+  "version": "1.7.5"
+ },
+ {
+  "id": "izzy:dev.djara.wafrn_rn",
+  "source": "izzy",
+  "name": "WAFRN",
+  "summary": "The social network that respects you",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.djara.wafrn_rn/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://app.wafrn.net/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.djara.wafrn_rn_10180022.apk",
+  "version": "1.18.2"
+ },
+ {
+  "id": "izzy:com.nerdoftheherd.tasker.rsync",
+  "source": "izzy",
+  "name": "Rsync for Tasker",
+  "summary": "Tasker plugin actions to allow running rsync over SSH",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.nerdoftheherd.tasker.rsync/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://nerdoftheherd.com/projects/rsync-for-tasker/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.nerdoftheherd.tasker.rsync_583.apk",
+  "version": "0.22"
+ },
+ {
+  "id": "izzy:com.kwasow.musekit",
+  "source": "izzy",
+  "name": "Musekit",
+  "summary": "A simple tuner and metronome, no distractions",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.kwasow.musekit/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/Kwasow/Musekit",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.kwasow.musekit_1721768605.apk",
+  "version": "3.1.0"
+ },
+ {
+  "id": "izzy:com.kunzisoft.keepass.libre",
+  "source": "izzy",
+  "name": "KeePassDX Libre - FOSS Password Safe",
+  "summary": "Manage Passkey / Password in a local and open-source vault",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.libre/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://www.keepassdx.com",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.libre_45900.apk",
+  "version": "4.5.9"
+ },
+ {
+  "id": "izzy:com.kunzisoft.keepass.free",
+  "source": "izzy",
+  "name": "KeePassDX Free - FOSS Password Safe",
+  "summary": "Manage Passkey / Password in a local and open-source vault",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.free/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://www.keepassdx.com",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.free_45900.apk",
+  "version": "4.5.9"
+ },
+ {
+  "id": "izzy:com.isayso.fire2kodi",
+  "source": "izzy",
+  "name": "Vushio Open (Fire2Kodi)",
+  "summary": "Send various Video Links from clipboard/share to Kodi TV",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.isayso.fire2kodi/de-DE/icon.png",
+  "stars": 0,
+  "homepage": "https://codeberg.org/Isayso/Fire2kodi",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.isayso.fire2kodi_34.apk",
+  "version": "0.90"
+ },
+ {
+  "id": "izzy:com.fibelatti.photowidget",
+  "source": "izzy",
+  "name": "Material Photo Widget",
+  "summary": "Photo Widget is a free, no-ads app to display photos on your home screen",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.fibelatti.photowidget/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/fibelatti/photo-widget",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.fibelatti.photowidget_1500000.apk",
+  "version": "1.50"
+ },
+ {
+  "id": "izzy:com.dede.android_eggs",
+  "source": "izzy",
+  "name": "Easter Eggs",
+  "summary": "Collections the Android release Easter Egg.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.dede.android_eggs/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/hushenghao/AndroidEasterEggs",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.dede.android_eggs_83.apk",
+  "version": "5.7.0"
+ },
+ {
+  "id": "izzy:com.bl4ckswordsman.cerberustiles",
+  "source": "izzy",
+  "name": "Cerberus Tiles",
+  "summary": "Quick Settings tiles and shortcuts for Google Pixel devices",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.bl4ckswordsman.cerberustiles/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/JoestarLabs/CerberusTiles",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.bl4ckswordsman.cerberustiles_504.apk",
+  "version": "0.5.4"
+ },
+ {
+  "id": "izzy:chromahub.rhythm.app",
+  "source": "izzy",
+  "name": "Rhythm",
+  "summary": "Your Music, Your Rhythm - Privacy-first player with Material 3 design.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/chromahub.rhythm.app/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://rhythmweb.vercel.app/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/chromahub.rhythm.app_565061360.apk",
+  "version": "5.6.506.1360-fdroid"
+ },
+ {
+  "id": "izzy:at.bitfire.davdroid",
+  "source": "izzy",
+  "name": "DAVx⁵",
+  "summary": "CalDAV/CardDAV Synchronization and Client",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/at.bitfire.davdroid/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://www.davx5.com/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/at.bitfire.davdroid_405220004.apk",
+  "version": "4.5.22-ose"
+ },
+ {
+  "id": "izzy:tf.charles.droid.alarme",
+  "source": "izzy",
+  "name": "Alarm",
+  "summary": "An alarm clock with sunrise simulation and scheduling based on your calendars",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/tf.charles.droid.alarme/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/grrosminet/Alarme",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/tf.charles.droid.alarme_33.apk",
+  "version": "33"
+ },
+ {
+  "id": "izzy:com.emanuelef.remote_capture",
+  "source": "izzy",
+  "name": "PCAPdroid",
+  "summary": "No-root network monitor, firewall and PCAP dumper for Android",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.emanuelef.remote_capture/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://emanuele-f.github.io/PCAPdroid",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.emanuelef.remote_capture_98.apk",
+  "version": "2.0.5"
+ },
+ {
+  "id": "izzy:org.onekash.kashcal",
+  "source": "izzy",
+  "name": "KashCal",
+  "summary": "Family on iCloud, work on Google, you on CalDAV? KashCal takes everyone's side.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/org.onekash.kashcal/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://kashcal.github.io/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.onekash.kashcal_845.apk",
+  "version": "2026.11.22"
+ },
+ {
+  "id": "izzy:dev.zwander.peertuberedirect",
+  "source": "izzy",
+  "name": "PeerTube Redirect",
+  "summary": "Deep linking proxy for PeerTube, to launch your selected client automatically",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.peertuberedirect/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/zacharee/MastodonRedirect",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.peertuberedirect_49.apk",
+  "version": "1.16.3"
+ },
+ {
+  "id": "izzy:dev.zwander.mastodonredirect",
+  "source": "izzy",
+  "name": "Mastodon Redirect",
+  "summary": "Deep linking proxy for Mastodon, to launch your selected client automatically",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.mastodonredirect/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/zacharee/MastodonRedirect",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.mastodonredirect_49.apk",
+  "version": "1.16.3"
+ },
+ {
+  "id": "izzy:dev.zwander.lemmyredirect",
+  "source": "izzy",
+  "name": "Lemmy Redirect",
+  "summary": "Deep linking proxy for Lemmy, to launch your selected client automatically",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.lemmyredirect/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/zacharee/MastodonRedirect",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.lemmyredirect_49.apk",
+  "version": "1.16.3"
+ },
+ {
+  "id": "izzy:com.vivi.vivimusic",
+  "source": "izzy",
+  "name": "vivi",
+  "summary": "A Material 3 YouTube Music client for Android",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.vivi.vivimusic/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/vivizzz007/vivi-music",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.vivi.vivimusic_82.apk",
+  "version": "7.0.3"
+ },
+ {
+  "id": "izzy:com.serranoie.app.minus",
+  "source": "izzy",
+  "name": "Minus",
+  "summary": "Register expenses, calculate and make reminders for your recurring expenses",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.serranoie.app.minus/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/isaacsa51/Minus",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.serranoie.app.minus_20110.apk",
+  "version": "2.1.1"
+ },
+ {
+  "id": "izzy:com.saverio.pdfviewer",
+  "source": "izzy",
+  "name": "Sav PDF Viewer Pro - Read PDFs",
+  "summary": "The simplest PDF viewer. No permissions required.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.saverio.pdfviewer/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://www.savpdfviewer.com/",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.saverio.pdfviewer_873.apk",
+  "version": "2.5.5"
+ },
+ {
+  "id": "izzy:com.lulu786.Alternate",
+  "source": "izzy",
+  "name": "Alternate",
+  "summary": "Local Caller ID detector. Identify unknown callers without clutter.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.lulu786.Alternate/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/BioHazard786/Alternate",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.lulu786.Alternate_20.apk",
+  "version": "3.3.0"
+ },
+ {
+  "id": "izzy:com.jamal2367.urlradio",
+  "source": "izzy",
+  "name": "URL Radio",
+  "summary": "Minimalist internet radio: find stations, listen, record. Free and ad-free.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.jamal2367.urlradio/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/jamal2362/URL-Radio",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.jamal2367.urlradio_145.apk",
+  "version": "14.5"
+ },
+ {
+  "id": "izzy:com.desarrollodroide.pagekeeper",
+  "source": "izzy",
+  "name": "Shiori",
+  "summary": "Requires your own Shiori server. Save links from any app and read offline.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.desarrollodroide.pagekeeper/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/DesarrolloAntonio/Shiori-Android-Client",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.desarrollodroide.pagekeeper_61.apk",
+  "version": "1.54.00"
+ },
+ {
+  "id": "izzy:com.daklok.biblelockscreen",
+  "source": "izzy",
+  "name": "Bible Lock Screen",
+  "summary": "Daily Bible verse on your lock screen wallpaper",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.daklok.biblelockscreen/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/DaKlok/BibleLockScreen",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.daklok.biblelockscreen_16.apk",
+  "version": "2.4"
+ },
+ {
+  "id": "izzy:com.berdik.letmedowngrade",
+  "source": "izzy",
+  "name": "Let Me Downgrade",
+  "summary": "Add support for downgrading apps on Android 12 through 17.",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.berdik.letmedowngrade/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/DavidBerdik/Let-Me-Downgrade",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.berdik.letmedowngrade_12.apk",
+  "version": "1.1.1"
+ },
+ {
+  "id": "izzy:com.amrdeveloper.turtle",
+  "source": "izzy",
+  "name": "Turtle",
+  "summary": "A Platform with Pythonic language to practice CPU/GPU programming on mobile",
+  "icon": "https://apt.izzysoft.de/fdroid/repo/com.amrdeveloper.turtle/en-US/icon.png",
+  "stars": 0,
+  "homepage": "https://github.com/AmrDeveloper/Turtle",
+  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.amrdeveloper.turtle_352.apk",
+  "version": "2.0.14"
  },
  {
   "id": "izzy:de.ph1b.audiobook",
@@ -55,17 +1298,6 @@
   "version": "5.9.0"
  },
  {
-  "id": "izzy:com.vivi.vivimusic",
-  "source": "izzy",
-  "name": "vivi",
-  "summary": "A Material 3 YouTube Music client for Android",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.vivi.vivimusic/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/vivizzz007/vivi-music",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.vivi.vivimusic_81.apk",
-  "version": "7.0.2"
- },
- {
   "id": "izzy:com.svenjacobs.app.leon",
   "source": "izzy",
   "name": "Léon – The URL Cleaner",
@@ -75,50 +1307,6 @@
   "homepage": "https://github.com/leon-cleaning-services/leon",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.svenjacobs.app.leon_296.apk",
   "version": "75"
- },
- {
-  "id": "izzy:com.leanbitlab.ltvL",
-  "source": "izzy",
-  "name": "LTvLauncher",
-  "summary": "An open-source, Flutter-based alternative launcher for Android TV.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.leanbitlab.ltvL/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/leanbitlab-org/LtvLauncher",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.leanbitlab.ltvL_8116.apk",
-  "version": "2026.11.22"
- },
- {
-  "id": "izzy:com.kelani.sbdtracker",
-  "source": "izzy",
-  "name": "Kelani SBD Tracker",
-  "summary": "Offline-first powerlifting tracker for Squat, Bench and Deadlift.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.kelani.sbdtracker/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/mburgosfr-star/kelani-sbd-tracker",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.kelani.sbdtracker_179.apk",
-  "version": "2.0.79"
- },
- {
-  "id": "izzy:com.eblan.launcher",
-  "source": "izzy",
-  "name": "Yagni Launcher",
-  "summary": "Stock Android Launcher From Scratch",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.eblan.launcher/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/T31n/YagniLauncher",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.eblan.launcher_115.apk",
-  "version": "1.1.5-alpha"
- },
- {
-  "id": "izzy:com.deliacheminot.mona",
-  "source": "izzy",
-  "name": "Mona - HRT journal",
-  "summary": "Your trans health companion",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.deliacheminot.mona/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/mona-hrt/mona",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.deliacheminot.mona_2036.apk",
-  "version": "1.25.3"
  },
  {
   "id": "izzy:com.deepanjanxyz.notepad",
@@ -132,17 +1320,6 @@
   "version": "1.0.33"
  },
  {
-  "id": "izzy:com.darkrockstudios.apps.hammer.android",
-  "source": "izzy",
-  "name": "Hammer",
-  "summary": "A simple tool for building stories.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.darkrockstudios.apps.hammer.android/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/Darkrock-Studios/hammer-editor",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.darkrockstudios.apps.hammer.android_312020000.apk",
-  "version": "3.12.2"
- },
- {
   "id": "izzy:com.boxlabs.hexdroid",
   "source": "izzy",
   "name": "HexDroid IRC",
@@ -152,28 +1329,6 @@
   "homepage": "https://hexdroid.boxlabs.uk/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.boxlabs.hexdroid_37.apk",
   "version": "1.7.9"
- },
- {
-  "id": "izzy:app.pwhs.universalinstaller",
-  "source": "izzy",
-  "name": "Universal Installer",
-  "summary": "APK/XAPK installer with silent installs via Shizuku, Root or Dhizuku.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/app.pwhs.universalinstaller/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://universal-installer.pwhs.app/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/app.pwhs.universalinstaller_49.apk",
-  "version": "2.0.1"
- },
- {
-  "id": "izzy:org.onekash.kashcal",
-  "source": "izzy",
-  "name": "KashCal",
-  "summary": "Family on iCloud, work on Google, you on CalDAV? KashCal takes everyone's side.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/org.onekash.kashcal/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://kashcal.github.io/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.onekash.kashcal_843.apk",
-  "version": "2026.11.20"
  },
  {
   "id": "izzy:org.handmadeideas.floccus",
@@ -275,28 +1430,6 @@
   "version": "5.8.1"
  },
  {
-  "id": "izzy:com.watea.radio_upnp",
-  "source": "izzy",
-  "name": "RadioUpnp",
-  "summary": "Minimalist internet radio with UPnP/DLNA & Google Cast support",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.watea.radio_upnp/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/watea/RadioUpnp",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.watea.radio_upnp_302035.apk",
-  "version": "3.02.035"
- },
- {
-  "id": "izzy:com.shub39.rush",
-  "source": "izzy",
-  "name": "Rush: Lyrics, Karaoke & Cards",
-  "summary": "Synced lyrics, romanization & beautiful share cards for your songs",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.shub39.rush/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/shub39/Rush",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.shub39.rush_7520.apk",
-  "version": "7.5.2"
- },
- {
   "id": "izzy:com.pyamsoft.tetherfi",
   "source": "izzy",
   "name": "TetherFuseNet",
@@ -317,17 +1450,6 @@
   "homepage": "https://github.com/enteraname74/SoulSearching",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.github.enteraname74.soulsearching_43.apk",
   "version": "0.17.3"
- },
- {
-  "id": "izzy:com.desarrollodroide.pagekeeper",
-  "source": "izzy",
-  "name": "Shiori",
-  "summary": "Client for your self-hosted Shiori bookmarks. Save from any app, read offline.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.desarrollodroide.pagekeeper/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/DesarrolloAntonio/Shiori-Android-Client",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.desarrollodroide.pagekeeper_60.apk",
-  "version": "1.53.02"
  },
  {
   "id": "izzy:com.codedead.deadhash",
@@ -407,17 +1529,6 @@
   "version": "v0.32"
  },
  {
-  "id": "izzy:devs.org.calculator",
-  "source": "izzy",
-  "name": "Calculator - Hide Files",
-  "summary": "Encrypted file vault with calculator interface",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/devs.org.calculator/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/Binondi/Calculator-Hide-Files",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/devs.org.calculator_18.apk",
-  "version": "2.1.3"
- },
- {
   "id": "izzy:dev.dettmer.simplenotes",
   "source": "izzy",
   "name": "Simple Notes Sync",
@@ -427,17 +1538,6 @@
   "homepage": "https://dettmer.dev/projects/simple-notes/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.dettmer.simplenotes_73.apk",
   "version": "2.25.0"
- },
- {
-  "id": "izzy:dev.bg.jetbird",
-  "source": "izzy",
-  "name": "JetBird",
-  "summary": "An unofficial, FLOSS, native Android NetBird client built with privacy in mind",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.bg.jetbird/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://codeberg.org/bg443/JetBird",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.bg.jetbird_611.apk",
-  "version": "1.9.1"
  },
  {
   "id": "izzy:de.praecipitator.literaplayer",
@@ -493,28 +1593,6 @@
   "homepage": "https://github.com/OneKeePass/mobile",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.onekeepassmobile_24.apk",
   "version": "0.25.0"
- },
- {
-  "id": "izzy:com.lulu786.Alternate",
-  "source": "izzy",
-  "name": "Alternate",
-  "summary": "Local Caller ID detector. Identify unknown callers without clutter.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.lulu786.Alternate/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/BioHazard786/Alternate",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.lulu786.Alternate_19.apk",
-  "version": "3.2.0"
- },
- {
-  "id": "izzy:com.isayso.fire2kodi",
-  "source": "izzy",
-  "name": "Vushio Open (Fire2Kodi)",
-  "summary": "Send various Video Links from clipboard/share to Kodi TV",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.isayso.fire2kodi/de-DE/icon.png",
-  "stars": 0,
-  "homepage": "https://codeberg.org/Isayso/Fire2kodi",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.isayso.fire2kodi_33.apk",
-  "version": "0.89"
  },
  {
   "id": "izzy:com.hardbacknutter.sshd",
@@ -605,17 +1683,6 @@
   "version": "5.6.0"
  },
  {
-  "id": "izzy:us.materialio.app",
-  "source": "izzy",
-  "name": "Materialious",
-  "summary": "Modern material design for YouTube and Invidious.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/us.materialio.app/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://materialio.us/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/us.materialio.app_302.apk",
-  "version": "1.18.35"
- },
- {
   "id": "izzy:tech.dongdongbh.mindwtr",
   "source": "izzy",
   "name": "Mindwtr - GTD Task Manager",
@@ -636,17 +1703,6 @@
   "homepage": "https://cryptomator.org/android/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.cryptomator_3237.apk",
   "version": "3.0.0"
- },
- {
-  "id": "izzy:moe.sable.client",
-  "source": "izzy",
-  "name": "Sable",
-  "summary": "A Matrix client with quality-of-life features",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/moe.sable.client/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://app.sable.moe/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/moe.sable.client_260110042.apk",
-  "version": "26.11.4"
  },
  {
   "id": "izzy:in.hridayan.ashell",
@@ -682,50 +1738,6 @@
   "version": "5.7.0-rc0"
  },
  {
-  "id": "izzy:eu.darken.bluemusic",
-  "source": "izzy",
-  "name": "Bluetooth Volume Manager",
-  "summary": "Individual voice & music volume configuration for Bluetooth devices.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/eu.darken.bluemusic/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/d4rken-org/bluemusic",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/eu.darken.bluemusic_30602000.apk",
-  "version": "3.6.2-rc0"
- },
- {
-  "id": "izzy:dev.zwander.peertuberedirect",
-  "source": "izzy",
-  "name": "PeerTube Redirect",
-  "summary": "Deep linking proxy for PeerTube, to launch your selected client automatically",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.peertuberedirect/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/zacharee/MastodonRedirect",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.peertuberedirect_47.apk",
-  "version": "1.16.1"
- },
- {
-  "id": "izzy:dev.zwander.mastodonredirect",
-  "source": "izzy",
-  "name": "Mastodon Redirect",
-  "summary": "Deep linking proxy for Mastodon, to launch your selected client automatically",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.mastodonredirect/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/zacharee/MastodonRedirect",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.mastodonredirect_47.apk",
-  "version": "1.16.1"
- },
- {
-  "id": "izzy:dev.zwander.lemmyredirect",
-  "source": "izzy",
-  "name": "Lemmy Redirect",
-  "summary": "Deep linking proxy for Lemmy, to launch your selected client automatically",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.lemmyredirect/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/zacharee/MastodonRedirect",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.zwander.lemmyredirect_47.apk",
-  "version": "1.16.1"
- },
- {
   "id": "izzy:com.tw.clipshare",
   "source": "izzy",
   "name": "ClipShare",
@@ -735,17 +1747,6 @@
   "homepage": "https://github.com/thevindu-w/clip_share_client",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.tw.clipshare_40400.apk",
   "version": "4.4.0"
- },
- {
-  "id": "izzy:com.shub39.grit",
-  "source": "izzy",
-  "name": "Grit: Habit Tracker, ToDo List",
-  "summary": "Simple to-do list & habit tracker with streaks, analytics and widgets",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.shub39.grit/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/shub39/Grit",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.shub39.grit_6500.apk",
-  "version": "6.5.0"
  },
  {
   "id": "izzy:com.metrolist.music",
@@ -759,17 +1760,6 @@
   "version": "14.0.1"
  },
  {
-  "id": "izzy:com.demizo.daily_you",
-  "source": "izzy",
-  "name": "Daily You",
-  "summary": "Every day is worth remembering…",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.demizo.daily_you/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/Demizo/Daily_You",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.demizo.daily_you_30110002.apk",
-  "version": "3.11.0"
- },
- {
   "id": "izzy:com.companyname.andriodapp1",
   "source": "izzy",
   "name": "Seeker",
@@ -781,39 +1771,6 @@
   "version": "3.15.1"
  },
  {
-  "id": "izzy:ac.mdiq.Podcini.A",
-  "source": "izzy",
-  "name": "Podcini.A - Extensible media instrument",
-  "summary": "Your premier podcast/media instrument, now extensible, capable of YouTubing",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/ac.mdiq.Podcini.A/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/XilinJia/Podcini.A",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/ac.mdiq.Podcini.A_159.apk",
-  "version": "12.22.2"
- },
- {
-  "id": "izzy:dev.djara.wafrn_rn",
-  "source": "izzy",
-  "name": "WAFRN",
-  "summary": "The social network that respects you",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.djara.wafrn_rn/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://app.wafrn.net/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.djara.wafrn_rn_10180012.apk",
-  "version": "1.18.1"
- },
- {
-  "id": "izzy:uk.nktnet.webviewkiosk",
-  "source": "izzy",
-  "name": "Webview Kiosk",
-  "summary": "Turn your Android device into a locked-down web page in fullscreen mode.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/uk.nktnet.webviewkiosk/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://webviewkiosk.nktnet.uk/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/uk.nktnet.webviewkiosk_143.apk",
-  "version": "0.26.28"
- },
- {
   "id": "izzy:org.kiwix.kiwixmobile.standalone",
   "source": "izzy",
   "name": "Kiwix",
@@ -823,17 +1780,6 @@
   "homepage": "https://www.kiwix.org/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.kiwix.kiwixmobile.standalone_5231955.apk",
   "version": "4.0.1"
- },
- {
-  "id": "izzy:dev.bg.skylib",
-  "source": "izzy",
-  "name": "Skylib",
-  "summary": "An alternative Bluesky frontend",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.bg.skylib/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://codeberg.org/bg443/Skylib",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.bg.skylib_14.apk",
-  "version": "1.3.2"
  },
  {
   "id": "izzy:compress.joshattic.us",
@@ -869,17 +1815,6 @@
   "version": "1.98.0"
  },
  {
-  "id": "izzy:com.sidhant.path",
-  "source": "izzy",
-  "name": "Path : Step Counter",
-  "summary": "Lightweight, privacy-first step tracker. No tracking, no ads, 100% open source.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.sidhant.path/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/sidhant947/Path",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.sidhant.path_3021.apk",
-  "version": "2.0.9"
- },
- {
   "id": "izzy:com.sidhant.periodictable",
   "source": "izzy",
   "name": "Periodic Table",
@@ -902,17 +1837,6 @@
   "version": "1.38.0"
  },
  {
-  "id": "izzy:com.likhithpraveenk.storii",
-  "source": "izzy",
-  "name": "Storii - audiobookshelf client",
-  "summary": "Audiobookshelf client with downloads, accurate playback sync, and Android Auto",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.likhithpraveenk.storii/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/likhithpraveenk/storii",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.likhithpraveenk.storii_5322.apk",
-  "version": "0.13.5"
- },
- {
   "id": "izzy:com.jbselfcompany.tyr",
   "source": "izzy",
   "name": "Tyr - P2P Email",
@@ -924,17 +1848,6 @@
   "version": "1.9.2.4"
  },
  {
-  "id": "izzy:app.simple.peri",
-  "source": "izzy",
-  "name": "Peristyle",
-  "summary": "Simple wallpaper manager app with Auto Wallpaper and Multi Folder support.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/app.simple.peri/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/Hamza417/Peristyle",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/app.simple.peri_986.apk",
-  "version": "v9.8.6"
- },
- {
   "id": "izzy:io.github.dorumrr.de1984",
   "source": "izzy",
   "name": "De1984",
@@ -944,17 +1857,6 @@
   "homepage": "https://github.com/dorumrr/de1984",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.dorumrr.de1984_55.apk",
   "version": "2.8.5"
- },
- {
-  "id": "izzy:com.gokadzev.musify",
-  "source": "izzy",
-  "name": "Musify",
-  "summary": "Unlock the full potential of music: Stream effortlessly with one app!",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.gokadzev.musify/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://gokadzev.github.io/Musify",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.gokadzev.musify_2188.apk",
-  "version": "10.7.1"
  },
  {
   "id": "izzy:com.nvllz.piggsy",
@@ -979,17 +1881,6 @@
   "version": "2.6.1"
  },
  {
-  "id": "izzy:io.github.alessioc42.sph",
-  "source": "izzy",
-  "name": "Lanis",
-  "summary": "App for the Hesse school portal.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/io.github.alessioc42.sph/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/lanis-mobile/lanis",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.alessioc42.sph_2097.apk",
-  "version": "4.3.0"
- },
- {
   "id": "izzy:io.github.aedev.flow",
   "source": "izzy",
   "name": "Flow",
@@ -999,17 +1890,6 @@
   "homepage": "https://Flow-tube.org",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.aedev.flow_20.apk",
   "version": "3.0.5"
- },
- {
-  "id": "izzy:com.tymwitko.recents",
-  "source": "izzy",
-  "name": "Recents",
-  "summary": "Launcher-agnostic \"Recents\" menu for Android.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.tymwitko.recents/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/tymwitko/Recents",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.tymwitko.recents_36.apk",
-  "version": "1.8.1"
  },
  {
   "id": "izzy:com.maelchiotti.localmaterialnotes",
@@ -1111,17 +1991,6 @@
   "version": "1.2.2"
  },
  {
-  "id": "izzy:pan.alexander.tordnscrypt",
-  "source": "izzy",
-  "name": "InviZible Pro **BETA**",
-  "summary": "Combine the strengths of Tor, DNSCrypt and I2P for security and anonymity",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/pan.alexander.tordnscrypt/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/Gedsh/InviZible",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/pan.alexander.tordnscrypt_2277.apk",
-  "version": "2.7.7"
- },
- {
   "id": "izzy:org.tagspaces.mobileapp",
   "source": "izzy",
   "name": "TagSpaces – Your versatile file organizer",
@@ -1210,17 +2079,6 @@
   "version": "2.8.0"
  },
  {
-  "id": "izzy:page.ooooo.geoshare",
-  "source": "izzy",
-  "name": "GeoShare: Jump Between Maps",
-  "summary": "Open map links in other map apps and copy coordinates",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/page.ooooo.geoshare/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/jakubvalenta/geoshare",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/page.ooooo.geoshare_55.apk",
-  "version": "6.12.2"
- },
- {
   "id": "izzy:io.github.sms2email.sms2email",
   "source": "izzy",
   "name": "SMS2Email",
@@ -1230,17 +2088,6 @@
   "homepage": "https://github.com/SMS2Email/SMS2Email",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.sms2email.sms2email_54.apk",
   "version": "1.2.0"
- },
- {
-  "id": "izzy:io.github.friesi23.mhabit",
-  "source": "izzy",
-  "name": "Table Habit",
-  "summary": "Boost your own habit growth with charts.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/io.github.friesi23.mhabit/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/FriesI23/mhabit",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.friesi23.mhabit_2209.apk",
-  "version": "1.27.20"
  },
  {
   "id": "izzy:io.freetubeapp.freetube",
@@ -1265,28 +2112,6 @@
   "version": "37.24.4.2o"
  },
  {
-  "id": "izzy:com.serranoie.app.minus",
-  "source": "izzy",
-  "name": "Minus",
-  "summary": "Register expenses, calculate and make reminders for your recurring expenses",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.serranoie.app.minus/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/isaacsa51/Minus",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.serranoie.app.minus_20100.apk",
-  "version": "2.1.0"
- },
- {
-  "id": "izzy:com.saverio.pdfviewer",
-  "source": "izzy",
-  "name": "Sav PDF Viewer Pro - Read PDFs",
-  "summary": "The simplest PDF viewer. No permissions required.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.saverio.pdfviewer/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://www.savpdfviewer.com/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.saverio.pdfviewer_863.apk",
-  "version": "2.5.4"
- },
- {
   "id": "izzy:com.mine.autooffbluetooth",
   "source": "izzy",
   "name": "Auto Off Bluetooth",
@@ -1296,17 +2121,6 @@
   "homepage": "https://github.com/The-First-King/Auto-Off-Bluetooth",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.mine.autooffbluetooth_10.apk",
   "version": "2.1"
- },
- {
-  "id": "izzy:com.fazilvk.fluxtube",
-  "source": "izzy",
-  "name": "FluxTube",
-  "summary": "Ad-free YouTube client with downloads, background play, PiP & multiple backends",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.fazilvk.fluxtube/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/mu-fazil-vk/FluxTube",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.fazilvk.fluxtube_2015.apk",
-  "version": "0.10.0"
  },
  {
   "id": "izzy:projects.medicationtracker",
@@ -1386,17 +2200,6 @@
   "version": "0.21.0"
  },
  {
-  "id": "izzy:com.maxrave.simpmusic",
-  "source": "izzy",
-  "name": "SimpMusic",
-  "summary": "A simple music app using YouTube Music for backend",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/maxrave-dev/SimpMusic",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.maxrave.simpmusic_63.apk",
-  "version": "2.6.0"
- },
- {
   "id": "izzy:com.leekleak.trafficlight.lite",
   "source": "izzy",
   "name": "Traffic Light Lite",
@@ -1406,28 +2209,6 @@
   "homepage": "https://github.com/leekleak/traffic-light",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.leekleak.trafficlight.lite_59.apk",
   "version": "3.4.5"
- },
- {
-  "id": "izzy:com.jvdegithub.aiscatcher",
-  "source": "izzy",
-  "name": "AIS-catcher",
-  "summary": "Turns your android phone with a cheap DVB-T dongle into a portable AIS receiver.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.jvdegithub.aiscatcher/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/jvde-github/AIS-catcher-for-Android",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.jvdegithub.aiscatcher_125.apk",
-  "version": "1.25"
- },
- {
-  "id": "izzy:com.github.stsaz.phiola",
-  "source": "izzy",
-  "name": "phiola",
-  "summary": "Fast audio player, recorder, converter",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.github.stsaz.phiola/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/stsaz/phiola",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.github.stsaz.phiola_21500.apk",
-  "version": "2.15"
  },
  {
   "id": "izzy:cat.mvmike.minimalcalendarwidget",
@@ -1507,17 +2288,6 @@
   "version": "1.23"
  },
  {
-  "id": "izzy:eu.faircode.email",
-  "source": "izzy",
-  "name": "FairEmail",
-  "summary": "FairEmail - Fully featured, open source, privacy oriented email app for Android",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/eu.faircode.email/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://email.faircode.eu/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/eu.faircode.email_2341.apk",
-  "version": "1.2341"
- },
- {
   "id": "izzy:dev.chuk.betterbahn",
   "source": "izzy",
   "name": "Besser Bahn",
@@ -1562,17 +2332,6 @@
   "version": "1.2.1"
  },
  {
-  "id": "izzy:com.hardbacknutter.nevertoomanybooks",
-  "source": "izzy",
-  "name": "NeverTooManyBooks",
-  "summary": "keep track of your books and comics",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.hardbacknutter.nevertoomanybooks/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/tfonteyn/NeverTooManyBooks",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.hardbacknutter.nevertoomanybooks_135.apk",
-  "version": "8.1.5"
- },
- {
   "id": "izzy:com.github.tmo1.sms_ie",
   "source": "izzy",
   "name": "SMS Import / Export",
@@ -1593,17 +2352,6 @@
   "homepage": "https://github.com/1372Slash/Zenith",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.etrisad.zenith_19.apk",
   "version": "1.6.5"
- },
- {
-  "id": "izzy:org.application.shikiapp",
-  "source": "izzy",
-  "name": "ShikiApp",
-  "summary": "Unofficial Shikimori mobile app",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/org.application.shikiapp/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/pewaru-333/ShikiApp",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.application.shikiapp_63.apk",
-  "version": "alpha-0.8.6"
  },
  {
   "id": "izzy:io.github.giuig.auraninja",
@@ -1650,28 +2398,6 @@
   "version": "2.13.7"
  },
  {
-  "id": "izzy:org.courville.nova",
-  "source": "izzy",
-  "name": "Nova Video Player",
-  "summary": "Video player for local/network content with subtitle/metadata download support",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/org.courville.nova/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://www.reddit.com/r/NovaVideoPlayer",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.courville.nova_2674922.apk",
-  "version": "6.6.5-20261111.1224"
- },
- {
-  "id": "izzy:deckers.thibault.aves",
-  "source": "izzy",
-  "name": "Aves",
-  "summary": "Gallery and metadata explorer",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/deckers.thibault.aves/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/deckerst/aves",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/deckers.thibault.aves_18402.apk",
-  "version": "1.15.10"
- },
- {
   "id": "izzy:de.ntdote.medicalcalendarlog",
   "source": "izzy",
   "name": "Medical Calendar Log",
@@ -1692,17 +2418,6 @@
   "homepage": "https://github.com/ZTFtrue/MonsterMusic",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.ztftrue.music_86.apk",
   "version": "0.1.86"
- },
- {
-  "id": "izzy:com.eddyizm.degoogled.tempus",
-  "source": "izzy",
-  "name": "Tempus",
-  "summary": "An open-source and privacy focused music client for Subsonic",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.eddyizm.degoogled.tempus/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://eddyizm.github.io/tempus/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.eddyizm.degoogled.tempus_53.apk",
-  "version": "4.32.0"
  },
  {
   "id": "izzy:com.drdisagree.colorblendr",
@@ -1727,28 +2442,6 @@
   "version": "2.0.1"
  },
  {
-  "id": "izzy:app.pwhs.blockads",
-  "source": "izzy",
-  "name": "BlockAds: Clean Internet",
-  "summary": "Block ads & trackers system-wide. Firewall, SafeSearch, profiles",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/app.pwhs.blockads/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/pass-with-high-score/blockads-android",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/app.pwhs.blockads_59.apk",
-  "version": "7.1.2"
- },
- {
-  "id": "izzy:de.hbch.traewelling",
-  "source": "izzy",
-  "name": "Träwelldroid",
-  "summary": "Free check-in service for recording journeys in public transport",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/de.hbch.traewelling/de/icon.png",
-  "stars": 0,
-  "homepage": "https://traewelldroid.de/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.hbch.traewelling_2302.apk",
-  "version": "2.27.0"
- },
- {
   "id": "izzy:alt.foss.brunothg.tacl",
   "source": "izzy",
   "name": "TACL",
@@ -1769,28 +2462,6 @@
   "homepage": "https://newpipe.net",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.schabi.newpipe_1017.apk",
   "version": "0.29.3"
- },
- {
-  "id": "izzy:dev.pgaxis.musicaxs",
-  "source": "izzy",
-  "name": "Music.axs",
-  "summary": "Free and open-source music player",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.pgaxis.musicaxs/cs-CZ/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/PGAxis/MusicPlayer",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.pgaxis.musicaxs_38.apk",
-  "version": "1.14.2"
- },
- {
-  "id": "izzy:com.vpnhood.client.android.web",
-  "source": "izzy",
-  "name": "VpnHood! CLIENT: Self-host VPN",
-  "summary": "Self-hosted, secure, and open-source VPN client (require server key)",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.vpnhood.client.android.web/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/vpnhood/VpnHood/wiki",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.vpnhood.client.android.web_872.apk",
-  "version": "9.1.872"
  },
  {
   "id": "izzy:com.sosauce.cutemusic",
@@ -1848,17 +2519,6 @@
   "version": "0.2.1"
  },
  {
-  "id": "izzy:dev.brgr.outspoke",
-  "source": "izzy",
-  "name": "Outspoke",
-  "summary": "On-device speech-to-text keyboard powered by Parakeet - no cloud, no tracking.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.brgr.outspoke/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/minburg/outspoke",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.brgr.outspoke_122.apk",
-  "version": "0.4.0"
- },
- {
   "id": "izzy:de.ericz.worldclockv2",
   "source": "izzy",
   "name": "World Clock v2",
@@ -1868,17 +2528,6 @@
   "homepage": "https://ericzeller.github.io/world-clock-v2-web/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.ericz.worldclockv2_39.apk",
   "version": "1.13.2"
- },
- {
-  "id": "izzy:com.w2sv.wifiwidget",
-  "source": "izzy",
-  "name": "WiFi Widget",
-  "summary": "Configurable widget for the monitoring of your WiFi connection details",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.w2sv.wifiwidget/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/w2sv/WiFi-Widget",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.w2sv.wifiwidget_76.apk",
-  "version": "1.8.51"
  },
  {
   "id": "izzy:com.sweak.qralarm",
@@ -1892,17 +2541,6 @@
   "version": "2.11.5"
  },
  {
-  "id": "izzy:com.openappslabs.jotter",
-  "source": "izzy",
-  "name": "Jotter",
-  "summary": "Not Just Another Notes App",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.openappslabs.jotter/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/OpenAppsLabs/Jotter",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.openappslabs.jotter_13.apk",
-  "version": "2.5.0"
- },
- {
   "id": "izzy:com.micoyc.speakthat",
   "source": "izzy",
   "name": "SpeakThat!",
@@ -1912,17 +2550,6 @@
   "homepage": "https://github.com/mitchib1440/SpeakThat",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.micoyc.speakthat_63.apk",
   "version": "1.9.2"
- },
- {
-  "id": "izzy:com.jksalcedo.passvault",
-  "source": "izzy",
-  "name": "PassVault",
-  "summary": "A secure, lightweight, and 100% offline password manager.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.jksalcedo.passvault/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/jksalcedo/PassVault",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.jksalcedo.passvault_45.apk",
-  "version": "2.2.3"
  },
  {
   "id": "izzy:com.gooseberrydevelopment.pinepods",
@@ -1956,17 +2583,6 @@
   "homepage": "https://github.com/jksalcedo/data-sim-switcher",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.jksalcedo.datasimswitcher_2.apk",
   "version": "1.1.0"
- },
- {
-  "id": "izzy:tk.zwander.lockscreenwidgets",
-  "source": "izzy",
-  "name": "Widgets Anywhere",
-  "summary": "Use your widgets on the lock screen again!",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/tk.zwander.lockscreenwidgets/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/zacharee/LockscreenWidgets",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/tk.zwander.lockscreenwidgets_221.apk",
-  "version": "4.7.4"
  },
  {
   "id": "izzy:org.mian.gitnex",
@@ -2057,17 +2673,6 @@
   "version": "1.1"
  },
  {
-  "id": "izzy:com.fibelatti.photowidget",
-  "source": "izzy",
-  "name": "Material Photo Widget",
-  "summary": "Photo Widget is a free, no-ads app to display photos on your home screen",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.fibelatti.photowidget/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/fibelatti/photo-widget",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.fibelatti.photowidget_1490000.apk",
-  "version": "1.49"
- },
- {
   "id": "izzy:com.ericlowry.dnstoggle",
   "source": "izzy",
   "name": "DNS Toggle",
@@ -2154,28 +2759,6 @@
   "homepage": "https://github.com/shub39/Dharmik",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.shub39.dharmik.online_4310.apk",
   "version": "4.3.1"
- },
- {
-  "id": "izzy:com.fibelatti.pinboard",
-  "source": "izzy",
-  "name": "Pinkt for Bookmarking",
-  "summary": "Pinkt is an unofficial bookmarking client for Pinboard and Linkding",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.fibelatti.pinboard/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/fibelatti/pinboard-kotlin",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.fibelatti.pinboard_3200000.apk",
-  "version": "3.20"
- },
- {
-  "id": "izzy:com.bl4ckswordsman.cerberustiles",
-  "source": "izzy",
-  "name": "Cerberus Tiles",
-  "summary": "Quick Settings tiles and shortcuts for Google Pixel devices",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.bl4ckswordsman.cerberustiles/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/JoestarLabs/CerberusTiles",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.bl4ckswordsman.cerberustiles_503.apk",
-  "version": "0.5.3"
  },
  {
   "id": "izzy:ca.ilianokokoro.umihi.music",
@@ -2266,17 +2849,6 @@
   "version": "3.2"
  },
  {
-  "id": "izzy:com.geeksville.mesh",
-  "source": "izzy",
-  "name": "Meshtastic",
-  "summary": "The official app for Meshtastic, an open-source, off-grid, mesh radio.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.geeksville.mesh/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://meshtastic.org/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.geeksville.mesh_29322943.apk",
-  "version": "2.8.4 (29322943) fdroid"
- },
- {
   "id": "izzy:io.github.tima22814.retromusic",
   "source": "izzy",
   "name": "Retro Music",
@@ -2321,17 +2893,6 @@
   "version": "2.6.0"
  },
  {
-  "id": "izzy:com.googol.android.apps.oneplayer",
-  "source": "izzy",
-  "name": "One Player",
-  "summary": "One Player is an offline all-in-one android native music & video Media Player",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.googol.android.apps.oneplayer/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/googol-apps/OnePlayer",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.googol.android.apps.oneplayer_49.apk",
-  "version": "1.7.9-foss"
- },
- {
   "id": "izzy:com.davidtakac.bura",
   "source": "izzy",
   "name": "Bura",
@@ -2352,17 +2913,6 @@
   "homepage": "https://github.com/bitscoper/bitscoper_cyberkit",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/bitscoper.bitscoper_cyberkit_20263103.apk",
   "version": "2026.11.3"
- },
- {
-  "id": "izzy:org.elnix.dragonlauncher",
-  "source": "izzy",
-  "name": "Dragon Launcher",
-  "summary": "Launch your apps via gesture",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/org.elnix.dragonlauncher/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/Elnix90/Dragon-Launcher",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.elnix.dragonlauncher_76.apk",
-  "version": "4.6.1 (Tardigrade)"
  },
  {
   "id": "izzy:com.printnotes.printnotes",
@@ -2519,28 +3069,6 @@
   "version": "1.3.0"
  },
  {
-  "id": "izzy:dev.msfjarvis.claw.android",
-  "source": "izzy",
-  "name": "Claw",
-  "summary": "unofficial client for lobste.rs",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.msfjarvis.claw.android/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/msfjarvis/compose-lobsters",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.msfjarvis.claw.android_17600.apk",
-  "version": "1.76.0"
- },
- {
-  "id": "izzy:dev.imranr.obtainium",
-  "source": "izzy",
-  "name": "Obtainium",
-  "summary": "Get Android app updates directly from the source",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.imranr.obtainium/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/ImranR98/Obtainium/wiki",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.imranr.obtainium_23623.apk",
-  "version": "1.7.4"
- },
- {
   "id": "izzy:com.zell_mbc.publicartexplorer.foss",
   "source": "izzy",
   "name": "PublicArtExplorer",
@@ -2572,28 +3100,6 @@
   "homepage": "http://learn.robosats.com/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.robosats_88002.apk",
   "version": "0.8.8-alpha"
- },
- {
-  "id": "izzy:com.kunzisoft.keepass.libre",
-  "source": "izzy",
-  "name": "KeePassDX Libre - FOSS Password Safe",
-  "summary": "Manage Passkey / Password in a local and open-source vault",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.libre/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://www.keepassdx.com",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.libre_45800.apk",
-  "version": "4.5.8"
- },
- {
-  "id": "izzy:com.kunzisoft.keepass.free",
-  "source": "izzy",
-  "name": "KeePassDX Free - FOSS Password Safe",
-  "summary": "Manage Passkey / Password in a local and open-source vault",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.free/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://www.keepassdx.com",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.kunzisoft.keepass.free_45800.apk",
-  "version": "4.5.8"
  },
  {
   "id": "izzy:ch.pocketpc.nearbyglasses",
@@ -2772,17 +3278,6 @@
   "version": "1.1.0"
  },
  {
-  "id": "izzy:com.razeeman.util.simpletimetracker",
-  "source": "izzy",
-  "name": "Simple Time Tracker",
-  "summary": "Time tracker for work, study, and building better daily habits.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.razeeman.util.simpletimetracker/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/Razeeman/Android-SimpleTimeTracker",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.razeeman.util.simpletimetracker_153.apk",
-  "version": "1.61"
- },
- {
   "id": "izzy:com.orgzlyrevived",
   "source": "izzy",
   "name": "Orgzly Revived",
@@ -2838,17 +3333,6 @@
   "version": "4.1.0"
  },
  {
-  "id": "izzy:com.rosan.dhizuku",
-  "source": "izzy",
-  "name": "Dhizuku",
-  "summary": "A tool that can share Device Owner permissions to other applications.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.rosan.dhizuku/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/iamr0s/Dhizuku",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.rosan.dhizuku_20.apk",
-  "version": "2.13.0"
- },
- {
   "id": "izzy:com.git.itdolan31.crystalpad",
   "source": "izzy",
   "name": "Crystalpad",
@@ -2858,17 +3342,6 @@
   "homepage": "https://github.com/itdolan31/crystalpad",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.git.itdolan31.crystalpad_13.apk",
   "version": "1.8.0"
- },
- {
-  "id": "izzy:com.craxiom.networksurvey",
-  "source": "izzy",
-  "name": "Network Survey",
-  "summary": "Survey cellular, Wi-Fi, Bluetooth and GNSS, then log, stream or upload the data",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.craxiom.networksurvey/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/christianrowlands/android-network-survey",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.craxiom.networksurvey_120002.apk",
-  "version": "2.0"
  },
  {
   "id": "izzy:com.bnyro.wallpaper",
@@ -2937,17 +3410,6 @@
   "version": "7.11.4"
  },
  {
-  "id": "izzy:app.pachli",
-  "source": "izzy",
-  "name": "Pachli for Mastodon",
-  "summary": "A full-featured Android client for Mastodon and similar servers.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/app.pachli/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://pachli.app/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/app.pachli_57.apk",
-  "version": "3.10.0"
- },
- {
   "id": "izzy:com.richardluo.globalIconPack",
   "source": "izzy",
   "name": "Global Icon Pack",
@@ -2979,28 +3441,6 @@
   "homepage": "https://openappslabs.github.io/OpenAppsLabs/Coffee/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.openappslabs.coffee_9.apk",
   "version": "1.6.1"
- },
- {
-  "id": "izzy:com.oksigenia.oksigenia_sos",
-  "source": "izzy",
-  "name": "Oksigenia SOS",
-  "summary": "Smart safety and distress alerts with fall and inactivity detection.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.oksigenia.oksigenia_sos/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/OksigeniaSL/oksigenia-sos",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.oksigenia.oksigenia_sos_432002.apk",
-  "version": "4.3.2"
- },
- {
-  "id": "izzy:com.monuk7735.nope.remote",
-  "source": "izzy",
-  "name": "Nope Remote",
-  "summary": "Universal IR & Android TV remote control with custom remotes, buttons & macros.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.monuk7735.nope.remote/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/monuk7735/nope-remote",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.monuk7735.nope.remote_26.apk",
-  "version": "2.6"
  },
  {
   "id": "izzy:dev.spiegl.flyingcarpet",
@@ -3045,28 +3485,6 @@
   "homepage": "https://ranobe.atulpatare.in/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.ranobe.ranobe_20.apk",
   "version": "v0.0.20"
- },
- {
-  "id": "izzy:org.listenbrainz.android",
-  "source": "izzy",
-  "name": "ListenBrainz",
-  "summary": "The Official ListenBrainz App",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/org.listenbrainz.android/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/metabrainz/listenbrainz-android",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.listenbrainz.android_21530.apk",
-  "version": "2.15.3.0"
- },
- {
-  "id": "izzy:dev.jdtech.jellyfin",
-  "source": "izzy",
-  "name": "Findroid",
-  "summary": "Third-party native Jellyfin app",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/dev.jdtech.jellyfin/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/jarnedemeulemeester/findroid",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.jdtech.jellyfin_34.apk",
-  "version": "1.2.0"
  },
  {
   "id": "izzy:com.teslor.sms_telebot",
@@ -3144,17 +3562,6 @@
   "homepage": "https://gitlab.com/derp-si/slovenijaRT",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/si.brezavta.mobile_1004000.apk",
   "version": "1.4.0"
- },
- {
-  "id": "izzy:s1m.hwfido2provider",
-  "source": "izzy",
-  "name": "Passchain",
-  "summary": "Use security key with Bluetooth, NFC, USB or your phone secure element",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/s1m.hwfido2provider/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://codeberg.org/s1m/hw-fido2-provider",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/s1m.hwfido2provider_14.apk",
-  "version": "1.1.1"
  },
  {
   "id": "izzy:org.paperwise.app",
@@ -3388,28 +3795,6 @@
   "version": "0.2.0"
  },
  {
-  "id": "izzy:ls.bloomee.musicplayer",
-  "source": "izzy",
-  "name": "Bloomee",
-  "summary": "Experience music without limits.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/ls.bloomee.musicplayer/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://tunes.bloomeex.org/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/ls.bloomee.musicplayer_2207.apk",
-  "version": "3.1.0"
- },
- {
-  "id": "izzy:eu.darken.apl",
-  "source": "izzy",
-  "name": "airplanes.live",
-  "summary": "airplanes.live Android app - For aviation enthusiasts",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/eu.darken.apl/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/d4rken-org/airplanes-live-app",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/eu.darken.apl_10000000.apk",
-  "version": "1.0.0-rc0"
- },
- {
   "id": "izzy:com.rootminusone8004.bazarnote",
   "source": "izzy",
   "name": "Bazarnote",
@@ -3441,28 +3826,6 @@
   "homepage": "https://github.com/Alfio010/notification-listener-android",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.alftendev.notlistener_53.apk",
   "version": "2.7.6"
- },
- {
-  "id": "izzy:com.akylas.documentscanner",
-  "source": "izzy",
-  "name": "OSS Document Scanner",
-  "summary": "Scan all your documents",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.akylas.documentscanner/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.akylas.documentscanner_165.apk",
-  "version": "1.26.2.165"
- },
- {
-  "id": "izzy:com.akylas.cardwallet",
-  "source": "izzy",
-  "name": "OSS Card Wallet",
-  "summary": "All your cards secured and without ad!",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.akylas.cardwallet/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/ossappscollective/OSS-DocumentScanner",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.akylas.cardwallet_88.apk",
-  "version": "1.15.2.88"
  },
  {
   "id": "izzy:app.flicky",
@@ -3520,17 +3883,6 @@
   "version": "2.0.0"
  },
  {
-  "id": "izzy:me.hackerchick.catima",
-  "source": "izzy",
-  "name": "Catima — Loyalty Card Wallet",
-  "summary": "For your barcodes, memberships, loyalty programs, coupons and tickets.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/me.hackerchick.catima/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/CatimaLoyalty/Android",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/me.hackerchick.catima_1006.apk",
-  "version": "2.45.2"
- },
- {
   "id": "izzy:dev.bg.bikebridge",
   "source": "izzy",
   "name": "BikeBridge",
@@ -3551,17 +3903,6 @@
   "homepage": "https://github.com/Masterisk-F/StationAccessSupporter",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.masterisk_f.accesssupporter_12.apk",
   "version": "0.2.1-v20260930"
- },
- {
-  "id": "izzy:com.dede.android_eggs",
-  "source": "izzy",
-  "name": "Easter Eggs",
-  "summary": "Collections the Android release Easter Egg.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.dede.android_eggs/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/hushenghao/AndroidEasterEggs",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.dede.android_eggs_82.apk",
-  "version": "5.6.0"
  },
  {
   "id": "izzy:com.castlewrath.hexpress",
@@ -3595,17 +3936,6 @@
   "homepage": "https://github.com/Ounzy/OpenBl",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.Ounzy.OpenBl_12.apk",
   "version": "4.0"
- },
- {
-  "id": "izzy:io.github.wiiznokes.gitnote",
-  "source": "izzy",
-  "name": "GitNote",
-  "summary": "Take note, using a git backend",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/io.github.wiiznokes.gitnote/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/wiiznokes/gitnote",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.wiiznokes.gitnote_23.apk",
-  "version": "26.10.2"
  },
  {
   "id": "izzy:com.deniscerri.ytdl",
@@ -3762,17 +4092,6 @@
   "version": "2.19.0"
  },
  {
-  "id": "izzy:com.best.deskclock",
-  "source": "izzy",
-  "name": "Clock",
-  "summary": "Alarm, clock, timer and stopwatch mode",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.best.deskclock/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/BlackyHawky/Clock",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.best.deskclock_2038.apk",
-  "version": "2.34"
- },
- {
   "id": "izzy:com.kaleedtc.privacium",
   "source": "izzy",
   "name": "Privacium",
@@ -3793,17 +4112,6 @@
   "homepage": "https://forum.xda-developers.com/android/apps-games/app-amaze-file-managermaterial-theme-t2937314",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.amaze.filemanager_126.apk",
   "version": "3.11.4"
- },
- {
-  "id": "izzy:at.bitfire.davdroid",
-  "source": "izzy",
-  "name": "DAVx⁵",
-  "summary": "CalDAV/CardDAV Synchronization and Client",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/at.bitfire.davdroid/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://www.davx5.com/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/at.bitfire.davdroid_405210002.apk",
-  "version": "4.5.21-ose"
  },
  {
   "id": "izzy:com.craxiom.networksurveyplus",
@@ -3848,17 +4156,6 @@
   "homepage": "https://kernelsu.org/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/me.weishu.kernelsu_32680.apk",
   "version": "v3.3.1"
- },
- {
-  "id": "izzy:chromahub.rhythm.app",
-  "source": "izzy",
-  "name": "Rhythm",
-  "summary": "Your Music, Your Rhythm - Privacy-first player with Material 3 design.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/chromahub.rhythm.app/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://rhythmweb.vercel.app/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/chromahub.rhythm.app_554991302.apk",
-  "version": "5.5.499.1302-fdroid"
  },
  {
   "id": "izzy:org.lyrion.squeezelite",
@@ -4147,17 +4444,6 @@
   "version": "4.47 GH"
  },
  {
-  "id": "izzy:com.daklok.biblelockscreen",
-  "source": "izzy",
-  "name": "Bible Lock Screen",
-  "summary": "Daily Bible verse on your lock screen wallpaper",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.daklok.biblelockscreen/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/DaKlok/BibleLockScreen",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.daklok.biblelockscreen_14.apk",
-  "version": "2.3"
- },
- {
   "id": "izzy:ch.martinstoeckli.silentnotes",
   "source": "izzy",
   "name": "SilentNotes",
@@ -4189,17 +4475,6 @@
   "homepage": "https://github.com/PYU224/koremd",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.pyu.koremd_20.apk",
   "version": "1.1.11"
- },
- {
-  "id": "izzy:com.nerdoftheherd.tasker.rsync",
-  "source": "izzy",
-  "name": "Rsync for Tasker",
-  "summary": "Tasker plugin actions to allow running rsync over SSH",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.nerdoftheherd.tasker.rsync/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://nerdoftheherd.com/projects/rsync-for-tasker/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.nerdoftheherd.tasker.rsync_573.apk",
-  "version": "0.21"
  },
  {
   "id": "izzy:com.dmouayad.my_quran",
@@ -4961,17 +5236,6 @@
   "version": "2.2.4-rc0"
  },
  {
-  "id": "izzy:com.sidhant.wallet",
-  "source": "izzy",
-  "name": "Wallet",
-  "summary": "Offline card vault with AES-256-GCM encryption. Zero internet, total privacy.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.sidhant.wallet/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/sidhant947/Wallet",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.sidhant.wallet_4502.apk",
-  "version": "1.0.42"
- },
- {
   "id": "izzy:net.kollnig.greasemilkyway",
   "source": "izzy",
   "name": "Digital Habits: Focus",
@@ -5115,17 +5379,6 @@
   "version": "1.3.0-rc0"
  },
  {
-  "id": "izzy:com.roundsalmon4.appverifier",
-  "source": "izzy",
-  "name": "AppVerifier BG",
-  "summary": "Verify installed apps against shared signature hashes and databases.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.roundsalmon4.appverifier/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/RoundSalmon4/AppVerifierBG",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.roundsalmon4.appverifier_30.apk",
-  "version": "0.7.2"
- },
- {
   "id": "izzy:com.ki_bun.pioneer",
   "source": "izzy",
   "name": "Pioneer",
@@ -5212,17 +5465,6 @@
   "homepage": "https://smswithoutborders.com/",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.afkanerd.sw0b_8703.apk",
   "version": "0.82.0"
- },
- {
-  "id": "izzy:com.jamal2367.urlradio",
-  "source": "izzy",
-  "name": "URL Radio",
-  "summary": "listen to many different radio stations over the Web",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.jamal2367.urlradio/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/jamal2362/URL-Radio",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.jamal2367.urlradio_131.apk",
-  "version": "13.1"
  },
  {
   "id": "izzy:net.hyx.app.volumenotification",
@@ -5511,17 +5753,6 @@
   "version": "1.3.0"
  },
  {
-  "id": "izzy:org.exbin.bined.editor.android",
-  "source": "izzy",
-  "name": "BinEd - Hex Editor",
-  "summary": "Editor for binary data (hex viewer/editor)",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/org.exbin.bined.editor.android/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/exbin/bined-android",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.exbin.bined.editor.android_20.apk",
-  "version": "0.2.11"
- },
- {
   "id": "izzy:me.arianb.usb_hid_client",
   "source": "izzy",
   "name": "USB HID Client",
@@ -5553,17 +5784,6 @@
   "homepage": "https://github.com/Cris1099/entropy",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.entropy_2.apk",
   "version": "1.0.1"
- },
- {
-  "id": "izzy:com.gitlab.mudlej.MjPdfReader",
-  "source": "izzy",
-  "name": "MJ PDF",
-  "summary": "A simple PDF viewer",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.gitlab.mudlej.MjPdfReader/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://gitlab.com/mudlej_android/mj_pdf_reader",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.gitlab.mudlej.MjPdfReader_2058.apk",
-  "version": "3.1.0"
  },
  {
   "id": "izzy:com.github.frimtec.android.pikettassist",
@@ -5962,17 +6182,6 @@
   "version": "1.5.2"
  },
  {
-  "id": "izzy:com.vlad805.fmradio",
-  "source": "izzy",
-  "name": "RFM Radio",
-  "summary": "Real FM radio for Android",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.vlad805.fmradio/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://rfm.velu.ga/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.vlad805.fmradio_900.apk",
-  "version": "0.9.0"
- },
- {
   "id": "izzy:com.my.kizzy",
   "source": "izzy",
   "name": "Kizzy",
@@ -6105,17 +6314,6 @@
   "version": "1.4.1.20260711"
  },
  {
-  "id": "izzy:com.aurora.store",
-  "source": "izzy",
-  "name": "Aurora Store",
-  "summary": "An unofficial FOSS client to Google Play with an elegant design and privacy",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.aurora.store/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://auroraoss.com",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.aurora.store_76.apk",
-  "version": "4.8.4"
- },
- {
   "id": "izzy:com.mensinator.app",
   "source": "izzy",
   "name": "Mensinator",
@@ -6136,17 +6334,6 @@
   "homepage": "https://github.com/vishal2376/snaptick",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.vishal2376.snaptick_14.apk",
   "version": "4.2"
- },
- {
-  "id": "izzy:com.je.dejpeg",
-  "source": "izzy",
-  "name": "DeJPEG",
-  "summary": "An offline image compression and noise remover",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.je.dejpeg/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://codeberg.org/dryerlint/dejpeg",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.je.dejpeg_410.apk",
-  "version": "4.1.0"
  },
  {
   "id": "izzy:org.gonbei774.pocketcheck",
@@ -6380,17 +6567,6 @@
   "version": "3.4.0-floss"
  },
  {
-  "id": "izzy:com.amrdeveloper.turtle",
-  "source": "izzy",
-  "name": "Turtle",
-  "summary": "A Platform with Pythonic language to practice CPU/GPU programming on mobile",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.amrdeveloper.turtle/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/AmrDeveloper/Turtle",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.amrdeveloper.turtle_332.apk",
-  "version": "2.0.12"
- },
- {
   "id": "izzy:dev.pranav.applock",
   "source": "izzy",
   "name": "App Lock",
@@ -6600,17 +6776,6 @@
   "version": "0.4.0"
  },
  {
-  "id": "izzy:de.eric_scheibler.tactileclock",
-  "source": "izzy",
-  "name": "Tactile Clock",
-  "summary": "Double click the power button of your device to vibrate the current time",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/de.eric_scheibler.tactileclock/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://www.eric-scheibler.de/de/blog/2016/05/android-app-tactileclock-vibriert-die-aktuelle-uhrzeit/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.eric_scheibler.tactileclock_17.apk",
-  "version": "2.6.2"
- },
- {
   "id": "izzy:com.jingcjie.wifi_direct_cable",
   "source": "izzy",
   "name": "WD Cable",
@@ -6631,17 +6796,6 @@
   "homepage": "https://github.com/warren-bank/Android-RTSP-IPCam-Viewer",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.github.warren_bank.rtsp_ipcam_viewer_5010023.apk",
   "version": "005.01.00-23API"
- },
- {
-  "id": "izzy:com.berdik.letmedowngrade",
-  "source": "izzy",
-  "name": "Let Me Downgrade",
-  "summary": "Add support for downgrading apps on Android 12 through 17.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.berdik.letmedowngrade/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/DavidBerdik/Let-Me-Downgrade",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.berdik.letmedowngrade_11.apk",
-  "version": "1.1.0"
  },
  {
   "id": "izzy:com.yoshi.rain",
@@ -6688,17 +6842,6 @@
   "version": "1.2.0"
  },
  {
-  "id": "izzy:org.privacyguides.verifiedapps",
-  "source": "izzy",
-  "name": "Privacy Guides Verified Apps",
-  "summary": "An app signing certificate hash verifier based on a crowdsourced dataset.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/org.privacyguides.verifiedapps/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/privacyguides/verified-apps-android",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.privacyguides.verifiedapps_26060014.apk",
-  "version": "26.6.14"
- },
- {
   "id": "izzy:cyou.sk5s.app.countdate",
   "source": "izzy",
   "name": "Countdate",
@@ -6730,28 +6873,6 @@
   "homepage": "https://github.com/jakebullet70/HomeCentral/wiki",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/sadLogic.HomeCentral_20.apk",
   "version": "3.3.0"
- },
- {
-  "id": "izzy:de.storchp.opentracks.osmplugin",
-  "source": "izzy",
-  "name": "OSM Dashboard for OpenTracks",
-  "summary": "OpenStreetMap dashboard for OpenTracks",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://opentracksapp.com/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin_71.apk",
-  "version": "6.10.0"
- },
- {
-  "id": "izzy:de.storchp.opentracks.osmplugin.offline",
-  "source": "izzy",
-  "name": "OSM Dashboard Offline for OpenTracks",
-  "summary": "OpenStreetMap dashboard for OpenTracks without internet permission",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin.offline/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://opentracksapp.com/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin.offline_71.apk",
-  "version": "6.10.0"
  },
  {
   "id": "izzy:com.akslabs.cloudgallery",
@@ -6873,17 +6994,6 @@
   "homepage": "https://github.com/robinsrk/flip_2_dnd",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/dev.robin.flip_2_dnd_1211.apk",
   "version": "12.1.1-free"
- },
- {
-  "id": "izzy:one.jwr.interstellar",
-  "source": "izzy",
-  "name": "Interstellar",
-  "summary": "An open source Mbin & Lemmy client, connecting you to the fediverse.",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/one.jwr.interstellar/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://interstellar.jwr.one/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/one.jwr.interstellar_2026.apk",
-  "version": "0.11.4"
  },
  {
   "id": "izzy:dev.yaky.usbcamviewer",
@@ -7150,17 +7260,6 @@
   "version": "3.0.10"
  },
  {
-  "id": "izzy:org.owntracks.android",
-  "source": "izzy",
-  "name": "OwnTracks",
-  "summary": "Your location companion",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/org.owntracks.android/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://owntracks.org/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/org.owntracks.android_420509001.apk",
-  "version": "2.5.9"
- },
- {
   "id": "izzy:com.omgodse.notally",
   "source": "izzy",
   "name": "Notally | Minimalist Notes",
@@ -7170,17 +7269,6 @@
   "homepage": "https://github.com/OmGodse/Notally",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.omgodse.notally_57.apk",
   "version": "6.2"
- },
- {
-  "id": "izzy:com.amrdeveloper.linkhub",
-  "source": "izzy",
-  "name": "LinkHub",
-  "summary": "Simple and effective link management app that can help you to mange links easily",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.amrdeveloper.linkhub/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/AmrDeveloper/LinkHub",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.amrdeveloper.linkhub_48.apk",
-  "version": "2.2.1"
  },
  {
   "id": "izzy:org.revengi.app",
@@ -7293,17 +7381,6 @@
   "version": "3.3.0"
  },
  {
-  "id": "izzy:com.machiav3lli.backup",
-  "source": "izzy",
-  "name": "Neo Backup",
-  "summary": "The open-source tool to backup your apps and data",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.machiav3lli.backup/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/NeoApplications/Neo-Backup",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.machiav3lli.backup_8331.apk",
-  "version": "8.3.18"
- },
- {
   "id": "izzy:org.projectsolutus.pomozen",
   "source": "izzy",
   "name": "Pomozen",
@@ -7414,17 +7491,6 @@
   "version": "v1.9.0"
  },
  {
-  "id": "izzy:com.nvllz.stepsy",
-  "source": "izzy",
-  "name": "Stepsy: Step Counter",
-  "summary": "Your lightweight step counting buddy",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.nvllz.stepsy/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/nvllz/stepsy",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.nvllz.stepsy_20.apk",
-  "version": "1.6.2"
- },
- {
   "id": "izzy:com.akylas.enforcedoze",
   "source": "izzy",
   "name": "EnforceDoze",
@@ -7511,17 +7577,6 @@
   "homepage": "https://triangularapps.blogspot.com/search/label/UrlChecker",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.trianguloy.urlchecker_47.apk",
   "version": "3.5"
- },
- {
-  "id": "izzy:com.kwasow.musekit",
-  "source": "izzy",
-  "name": "Musekit",
-  "summary": "A simple tuner and metronome, no distractions",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.kwasow.musekit/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/Kwasow/Musekit",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.kwasow.musekit_1721768604.apk",
-  "version": "3.0.0"
  },
  {
   "id": "izzy:de.binarynoise.AutomaticAdvancedSettingsExpander",
@@ -13288,17 +13343,6 @@
   "version": "1.0.3"
  },
  {
-  "id": "izzy:com.smartpack.kernelmanager",
-  "source": "izzy",
-  "name": "SmartPack-Kernel Manager",
-  "summary": "The Ultimate Tool to Manage your Kernel!",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.smartpack.kernelmanager/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://smartpack.github.io/spkm/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.smartpack.kernelmanager_177.apk",
-  "version": "v17.7"
- },
- {
   "id": "izzy:com.whatever.verifit",
   "source": "izzy",
   "name": "Verifit",
@@ -14256,17 +14300,6 @@
   "version": "1.0"
  },
  {
-  "id": "izzy:com.smartpack.busyboxinstaller",
-  "source": "izzy",
-  "name": "BusyBox Installer",
-  "summary": "A one-click BusyBox installation utility for Android",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.smartpack.busyboxinstaller/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://smartpack.github.io/bbi/",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.smartpack.busyboxinstaller_18.apk",
-  "version": "v2.7"
- },
- {
   "id": "izzy:com.markobl.calllogsync",
   "source": "izzy",
   "name": "Call Log Sync",
@@ -14606,17 +14639,6 @@
   "homepage": "https://github.com/Sentaroh/SMBSync2",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.sentaroh.android.SMBSync2_286.apk",
   "version": "2.54"
- },
- {
-  "id": "izzy:com.smartpack.kernelprofiler",
-  "source": "izzy",
-  "name": "Kernel Profiler",
-  "summary": "The easiest way to manage your kernel settings",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/com.smartpack.kernelprofiler/en-US/icon.png",
-  "stars": 0,
-  "homepage": "https://github.com/SmartPack/KernelProfiler/wiki",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.smartpack.kernelprofiler_13.apk",
-  "version": "v0.13"
  },
  {
   "id": "izzy:xyz.ruin.droidref",
@@ -15299,17 +15321,6 @@
   "homepage": "https://github.com/jecelyin/920-text-editor-v2",
   "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.jecelyin.editor.v2_32.apk",
   "version": "v2.17.8.30"
- },
- {
-  "id": "izzy:com.gigabytedevelopersinc.app.explorer",
-  "source": "izzy",
-  "name": "FireFiles",
-  "summary": "light-weight but powerful Android File Manager",
-  "icon": "https://apt.izzysoft.de/fdroid/repo/icons/com.gigabytedevelopersinc.app.explorer.22.png",
-  "stars": 0,
-  "homepage": "https://github.com/gigabytedevelopers/FireFiles",
-  "apkUrl": "https://apt.izzysoft.de/fdroid/repo/com.gigabytedevelopersinc.app.explorer_22.apk",
-  "version": "2.3.7"
  },
  {
   "id": "izzy:com.by_syk.netupdown",
